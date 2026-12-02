@@ -1,0 +1,16 @@
+POST http://localhost:3000/items
+Content-Type: application/json
+
+{"name":"Pen"}
+
+###
+GET http://localhost:3000/items/1
+
+###
+PUT http://localhost:3000/items/1
+Content-Type: application/json
+
+{"name":"Book"}
+
+###
+DELETE http://localhost:3000/items/1
